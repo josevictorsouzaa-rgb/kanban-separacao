@@ -1,0 +1,5 @@
+{
+  "name": "SFSP - Sistema de Controle de Peças",
+  "description": "Sistema completo de logística automotiva com painel de vendas, kanban de separação, modo quiosque e analytics administrativo.",
+  "requestFramePermissions": []
+}
